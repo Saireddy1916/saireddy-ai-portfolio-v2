@@ -1,0 +1,10 @@
+﻿Sai Reddy is an aspiring Generative AI Engineer, Agentic AI Engineer, and AI Automation Developer.
+Sai Reddy works with Python, SQL, LangChain, LangGraph, CrewAI, RAG, Graph RAG, FAISS, Qdrant, Azure OpenAI, FastAPI, Streamlit, Docker, n8n, MCP, and GitHub Actions.
+KnowledgeMind AI is Sai Reddy's enterprise RAG project using Python, LangChain, FAISS, and Azure OpenAI.
+AgentResearch AI is Sai Reddy's multi-agent research project exploring AI agents, task planning, and research automation.
+VoiceDesk AI is Sai Reddy's voice assistant project exploring conversational AI and receptionist automation.
+SocialPilot AI explores automated social media content generation and workflows.
+DataPilot AI explores AI-assisted data analysis and reporting.
+Sai Reddy's GitHub profile is https://github.com/saireddy1916.
+Sai Reddy's email address is saireddythippireddy74@gmail.com.
+Sai Reddy's contact number is +91 6302723957.
